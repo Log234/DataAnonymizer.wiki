@@ -9,10 +9,10 @@ Here is an index of the various guides available:
 This section describes how the various data cleaning settings change the data and what they check for.
 
 ### General
- - Removes white space from the start and end of the field. `   Some data    ` -> `Some data`
+ - Removes white space from the start and end of the field. `~~~~Some data~~~~` -> `Some data` (`~` represents space: ` `)
 
 ### Name
- - Removes white space from the start and end of the field. `   Some data    ` -> `Some data`
+ - Removes white space from the start and end of the field. `~~~~Some data~~~~` -> `Some data` (`~` represents space: ` `)
  - Simplifies names `Last Name, First Name` -> `First Name Last Name`
  - Removes trailing commas. `Alex Minsy Smith,` -> `Alex Minsy Smith`
  - Checks for shortened names. `Alex M. Smith` -> Shortened names are not allowed
@@ -20,7 +20,7 @@ This section describes how the various data cleaning settings change the data an
  - Checks for names with parentheses. `Alex Minsy Smith (CEO)` -> Names with parentheses are not allowed
 
 ### Company
- - Removes white space from the start and end of the field. `   Some data    ` -> `Some data`
+ - Removes white space from the start and end of the field. `~~~~Some data~~~~` -> `Some data` (`~` represents space: ` `)
  - Makes company names UPPERCASE in accordance with [Brønnøysundregistrene](https://brreg.no). `Company Name` -> `COMPANY NAME`
  - Normalizes company type identifier and moves it to the end of the field, in accordance with [Brønnøysundregistrene](https://brreg.no).
    - `A/S COMPANY` -> `COMPANY AS`
