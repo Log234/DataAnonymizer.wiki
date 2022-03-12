@@ -19,10 +19,10 @@ This is a comprehensive guide on how to process data with the DataAnonymizer.
 ![image](https://user-images.githubusercontent.com/2419963/157931511-b17d0428-e913-431c-be3b-0ce00309087c.png)
 9. Click `Save data file` and select where to save the cleaned and anonymized data.
 10. Click `Save key file` and select where to save the key file.
-11. **If the key file should be encrypted**, ensure `encrypt` is toggled on.
+11. **If the key file should be encrypted**, ensure `Encrypt` is toggled on.
 12. Click `Next`.
 ![image](https://user-images.githubusercontent.com/2419963/157932784-ea2ce394-cf80-4703-b1d1-a37b382fa958.png)
-13. If `encrypt` was selected, but the key file was not previously encrypted, the program will generate an encryption key for you.
+13. If `Encrypt` was selected, but the key file was not previously encrypted, the program will generate an encryption key for you.
 14. Store the encryption key in a secure location (**It cannot be retrieved after the fact**).
 15. Close the program.
 ![image](https://user-images.githubusercontent.com/2419963/157933453-d599e968-62e5-4b81-beda-43b80cc6e3f4.png)
