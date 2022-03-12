@@ -29,7 +29,7 @@ This section describes how the various data cleaning settings change the data an
 
 ### Company
  - Removes white space from the start and end of the field. `~~~~Some data~~~~` -> `Some data` (`~` represents space: ` `)
- - Makes company names UPPERCASE in accordance with [Brønnøysundregistrene](https://brreg.no). `Company Name` -> `COMPANY NAME`
+ - Makes company names UPPER CASE, in accordance with [Brønnøysundregistrene](https://brreg.no). `Company Name` -> `COMPANY NAME`
  - Normalizes company type identifier and moves it to the end of the field, in accordance with [Brønnøysundregistrene](https://brreg.no).
    - `A/S COMPANY` -> `COMPANY AS`
    - `COMPANY A.s.` -> `COMPANY AS`
