@@ -1,4 +1,5 @@
 Welcome to the DataAnonymizer wiki!
+This wiki contains documentation for the data anonymization software, developed for [Institute for Social Research](https://www.samfunnsforskning.no/english/).
 
 ## Guides
 Here is an index of the various guides available:
